@@ -1,0 +1,14 @@
+# Overrides for creditrisk.config.Config (only set what you want to change).
+seed: 42
+n_loans: 8000
+vintage_start_year: 2010
+vintage_end_year: 2018
+obs_cutoff: "2021-12"
+default_dlq_status: 6
+train_vintage_max: 2015
+valid_vintage_range: [2016, 2016]
+test_vintage_range: [2017, 2018]
+max_age: 60
+neg_sample_rate: 0.15
+horizon_months: 24
+macro_lag_months: 2
